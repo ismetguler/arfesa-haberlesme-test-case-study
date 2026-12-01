@@ -1,6 +1,6 @@
 # Arfesa Rocket Telemetry Communication Test
 
-A communication test I worked on as a member of the software team of the Arfesa rocket club (TEKNOFEST Rocket Competition).
+A communication test I worked on as a member of the software team of the Arfesa rocket team (TEKNOFEST Rocket Competition).
 
 The goal was to check that sensor data moves correctly between the STM32 boards of the rocket over **SPI, I2C and UART**.
 
