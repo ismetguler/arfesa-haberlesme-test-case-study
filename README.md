@@ -1,31 +1,24 @@
-# 🛰️ ARFESA — Rocket Telemetry Communication Test
+# Arfesa Rocket Telemetry Communication Test
 
-> STM32-based telemetry communication test case study for the ARFESA TEKNOFEST rocket team.
+A communication test I worked on as a member of the software team of the Arfesa rocket club (TEKNOFEST Rocket Competition).
 
-![C](https://img.shields.io/badge/C-A8B9CC?logo=c&logoColor=black)
-![STM32](https://img.shields.io/badge/STM32-03234B?logo=stmicroelectronics&logoColor=white)
+The goal was to check that sensor data moves correctly between the STM32 boards of the rocket over **SPI, I2C and UART**.
 
-## About
+## What's inside
 
-A focused test/case study for the avionics communication layer of a TEKNOFEST competition rocket. It validates real-time, multi-sensor data flow on **STM32** microcontrollers over **SPI / I2C / UART**, as part of the rocket's flight-data pipeline.
+- Reading sensor data over SPI and I2C
+- Sending and receiving data between boards over UART
+- Simple checks to see that the data arrives complete and in the right order
 
-## Highlights
+## Tech
 
-- 📡 Multi-sensor data acquisition over SPI / I2C / UART
-- 🎯 Experiments with Kalman filtering for altitude estimation
-- ⚡ Real-time data-flow optimization for the avionics backend
-- 🪂 Part of fail-safe flight & recovery logic
+- C (STM32 HAL)
+- STM32 microcontroller
+- SPI, I2C, UART
 
-## Tech stack
+## How to run
 
-- **C** (bare-metal / STM32 HAL)
-- **STM32** microcontrollers
-- **FreeRTOS**
-- Buses: **SPI, I2C, UART**
-
-## Build
-
-Open with **STM32CubeIDE** (or build with the ARM GCC toolchain), flash to the target STM32 board.
+Open the project in **STM32CubeIDE**, build it and flash it to the STM32 board.
 
 ---
-Built with AI-assisted development · Made by [İsmet Güler](https://github.com/ismetguler) · [Portfolio](https://ismetguler.github.io)
+[İsmet Güler](https://github.com/ismetguler) · [Portfolio](https://ismetguler.github.io)
